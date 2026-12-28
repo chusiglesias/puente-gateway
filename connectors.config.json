@@ -1,0 +1,20 @@
+{
+  "connectors": [
+    {
+      "type": "http-json",
+      "name": "jsonplaceholder",
+      "baseUrl": "https://jsonplaceholder.typicode.com"
+    },
+    {
+      "type": "openapi",
+      "name": "petstore",
+      "specUrl": "https://petstore3.swagger.io/api/v3/openapi.json"
+    },
+    {
+      "type": "postgres",
+      "name": "local-pg",
+      "connectionString": "postgres://postgres:postgres@localhost:5432/demo",
+      "allowlist": ["users"]
+    }
+  ]
+}

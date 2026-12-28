@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Puente — Conecta tus sistemas a tus agentes de IA</title>
+  <style>
+    :root { --bg:#0d1117; --panel:#161b22; --border:#30363d; --text:#e6edf3; --muted:#8b949e; --accent:#2f81f7; --green:#3fb950; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; }
+    .badge { display: inline-block; font-size: 13px; color: var(--accent); border: 1px solid var(--border); border-radius: 20px; padding: 4px 12px; margin-bottom: 20px; }
+    h1 { font-size: 34px; line-height: 1.2; margin-bottom: 16px; }
+    .sub { color: var(--muted); font-size: 18px; margin-bottom: 28px; }
+    .card { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 20px; margin-bottom: 16px; }
+    .card h3 { font-size: 16px; margin-bottom: 8px; }
+    .card p, .card li { color: var(--muted); font-size: 15px; }
+    ul { padding-left: 20px; }
+    code { background: #0b0f14; border: 1px solid var(--border); border-radius: 6px; padding: 1px 6px; font-size: 13px; }
+    pre { background: #0b0f14; border: 1px solid var(--border); border-radius: 8px; padding: 14px; overflow-x: auto; font-size: 13px; margin: 12px 0; }
+    .cta { text-align: center; margin: 32px 0 16px; }
+    input[type=email] { width: 100%; max-width: 380px; padding: 12px 14px; border-radius: 8px; border: 1px solid var(--border); background: #0b0f14; color: var(--text); font-size: 15px; }
+    button { margin-top: 12px; background: var(--green); color: #06120a; border: 0; border-radius: 8px; padding: 12px 22px; font-size: 15px; font-weight: 600; cursor: pointer; }
+    .foot { color: var(--muted); font-size: 13px; text-align: center; margin-top: 40px; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">Open source · MCP · A2A</span>
+    <h1>Conecta tus sistemas internos a tus agentes de IA — en un solo endpoint.</h1>
+    <p class="sub">Puente expone Postgres, Jira, Salesforce, Google Sheets y tus APIs a cualquier agente, con un único punto de control. Sin integrar cada sistema a mano.</p>
+
+    <div class="card">
+      <h3>El problema</h3>
+      <p>Ya despliegas agentes de IA, pero cada sistema interno se conecta a cada agente a mano: código duplicado, credenciales dispersas y sin control de quién toca qué.</p>
+    </div>
+
+    <div class="card">
+      <h3>Cómo funciona</h3>
+      <ul>
+        <li><strong>Conectores declarativos</strong>: añade un sistema en una línea de configuración.</li>
+        <li><strong>Un endpoint MCP</strong>: el agente ve todas tus herramientas en un solo lugar.</li>
+        <li><strong>Gobernanza</strong> (próximo): autenticación, permisos por agente y auditoría.</li>
+      </ul>
+      <pre><code>npm install
+npm run dev
+# http://localhost:3000/mcp</code></pre>
+    </div>
+
+    <div class="card">
+      <h3>Estado actual (v0.1)</h3>
+      <ul>
+        <li>Conector <code>http-json</code> (HTTP GET de solo lectura).</li>
+        <li>Conector <code>openapi</code> (genera una herramienta MCP por operación de cualquier spec OpenAPI 3.x).</li>
+        <li>Repo en GitHub: <a href="https://github.com/tu-usuario/puente-gateway">puente-gateway</a>.</li>
+      </ul>
+    </div>
+
+    <div class="cta">
+      <h3>¿Quieres probarlo en tu empresa o añadir tu sistema?</h3>
+      <p class="sub" style="font-size:15px">Únete a la lista de espera y te avisamos (y te añadimos tu conector).</p>
+      <form name="waitlist" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="waitlist" />
+        <p style="display:none"><label>No rellenar: <input name="bot-field" /></label></p>
+        <input type="email" name="email" placeholder="tu@empresa.com" required />
+        <br />
+        <button type="submit">Quiero probarlo</button>
+      </form>
+    </div>
+
+    <p class="foot">Construido a coste 0 € · Apache-2.0 · <a href="https://github.com/tu-usuario/puente-gateway">Ver el código</a></p>
+  </div>
+</body>
+</html>
